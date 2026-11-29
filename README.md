@@ -139,6 +139,7 @@ I am especially interested in systems where language models operate inside a con
 ![Multi-Agent](https://img.shields.io/static/v1?label=Multi-Agent&message=Orchestration&color=6D28D9&style=flat-square)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-MCP-D97706?style=flat-square)
 ![Embeddings](https://img.shields.io/badge/Vector-Embeddings-059669?style=flat-square)
+![Tool Calling](https://img.shields.io/static/v1?label=Structured&message=Tool%20Calling&color=6D28D9&style=flat-square)
 
 ### Backend & Workflow Automation
 
@@ -148,6 +149,7 @@ I am especially interested in systems where language models operate inside a con
 ![FastMCP](https://img.shields.io/badge/FastMCP-Tool_Servers-0F766E?style=flat-square)
 ![Playwright](https://img.shields.io/badge/Playwright-Automation-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![SQLite](https://img.shields.io/static/v1?label=SQLite&message=Persistence&color=003B57&style=flat-square)
+![Tkinter](https://img.shields.io/static/v1?label=Tkinter&message=Desktop%20UI&color=2563EB&style=flat-square)
 
 ### Cloud & External Integrations
 
@@ -155,6 +157,8 @@ I am especially interested in systems where language models operate inside a con
 ![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-Object_Storage-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![ElevenLabs](https://img.shields.io/static/v1?label=ElevenLabs&message=Text%20to%20Speech&color=111827&style=flat-square)
 ![Gmail API](https://img.shields.io/static/v1?label=Gmail&message=API&color=EA4335&style=flat-square)
+![Telegram Bot API](https://img.shields.io/static/v1?label=Telegram&message=Bot%20API&color=229ED9&style=flat-square&logo=telegram&logoColor=white)
+![python-telegram-bot](https://img.shields.io/static/v1?label=python--telegram--bot&message=Integration&color=1681B5&style=flat-square)
 
 ### Retrieval & Data Processing
 
@@ -171,6 +175,8 @@ I am especially interested in systems where language models operate inside a con
 ![Validation](https://img.shields.io/static/v1?label=Data&message=Validation&color=0F766E&style=flat-square)
 ![Security](https://img.shields.io/badge/Security-Controls-B91C1C?style=flat-square)
 ![HITL](https://img.shields.io/badge/Human--in--the--Loop-Review-7C3AED?style=flat-square)
+![SQL Transactions](https://img.shields.io/static/v1?label=SQL&message=Transactions&color=334155&style=flat-square)
+![Idempotency](https://img.shields.io/static/v1?label=Idempotency&message=Controls&color=0F766E&style=flat-square)
 
 ---
 
