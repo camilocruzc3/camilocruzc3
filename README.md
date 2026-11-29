@@ -19,6 +19,7 @@ My work focuses on Python, retrieval-augmented generation, multi-agent orchestra
 - **Retrieval-Augmented Generation systems** for querying PDF and Excel knowledge bases with hybrid retrieval and source traceability.
 - **AI agents and MCP integrations** with explicit orchestration, controlled tool execution and human-review fallbacks.
 - **Multi-agent editorial automation** for source-based research, content generation, audio preparation and approval-gated delivery.
+- **Conversational finance applications** with structured AI proposals, deterministic ledger rules and explicit user confirmation.
 - **Intelligent document-processing pipelines** for extracting, validating and exporting structured information from scanned forms.
 - **Privacy-aware AI architectures** that reduce the exposure of sensitive information before external model calls.
 - **Production-oriented Python applications** with modular components, configuration management, validation and security controls.
@@ -36,6 +37,18 @@ Working Python-based editorial application coordinating specialized AI agents to
 **Engineering focus:** agent specialization, source traceability, editorial memory, workflow state management, quality gates and controlled delivery.
 
 **Public repository:** Technical case study, application screenshots, architecture and selected standalone components; full application source remains private.
+
+---
+
+### [MoneyOps — AI Personal Finance Agent](https://github.com/camilocruzc3/moneyops-ai-finance-agent)
+
+Working personal-finance application that combines a Telegram conversational interface, structured AI proposals and a Python-controlled financial ledger with explicit user confirmation.
+
+`Python` `OpenAI Responses API` `Telegram` `SQLite` `Tkinter` `Human-in-the-Loop`
+
+**Engineering focus:** deterministic financial validation, transaction consistency, approval workflows, idempotency, audit trails and controlled model execution.
+
+**Public repository:** Architecture, synthetic examples and selected standalone components; original application and private financial information remain unpublished.
 
 ---
 
